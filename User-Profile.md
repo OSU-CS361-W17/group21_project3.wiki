@@ -4,9 +4,11 @@ Battleship is a simple, easy to understand game. Because of this we believe that
 # User Profile:
 
 ## Name: Casey
-## Age: 9 - 14
+## Age: 12
 
-Casey is a young girl. She has an older brother who often plays computer games. This causes her to also be interested in computer games. However, like most 9-14 year children she does not own a computer and is only allowed limited time on her parents laptops. The lack of access means that she is limited to web based games, as her parents don't want games installed on their computers. Likewise, her limited time of access means that she is limited to games that are quick to play, don't require immersion, and are easy to understand.
+Casey is a young girl. She has an older brother who often plays computer games. This causes her to also be interested in computer games. However, like most 12 year children she does not own a computer and is only allowed limited time on her parents laptops. The lack of access means that she is limited to web based games, as her parents don't want games installed on their computers. Likewise, her limited time of access means that she is limited to games that are quick to play, don't require immersion, and are easy to understand.
+
+Casey likes to learn things by tinkering, that is, through trial and error. She does not like reading instructions and wants to start playing the game right away. She knows that she'll figure it out soon enough. Long instruction screens and tutorials bore her, which causes her to quickly lose interest in the game that she was attempting to play.
 
 ## Summary
 * Time to play: Minimal
